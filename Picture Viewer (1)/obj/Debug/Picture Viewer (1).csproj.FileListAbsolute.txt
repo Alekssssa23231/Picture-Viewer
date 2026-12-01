@@ -1,0 +1,10 @@
+E:\Praksa\Picture Viewer (1)\Picture Viewer (1)\obj\Debug\Picture Viewer (1).csproj.AssemblyReference.cache
+E:\Praksa\Picture Viewer (1)\Picture Viewer (1)\obj\Debug\Picture_Viewer__1_.Form1.resources
+E:\Praksa\Picture Viewer (1)\Picture Viewer (1)\obj\Debug\Picture_Viewer__1_.Properties.Resources.resources
+E:\Praksa\Picture Viewer (1)\Picture Viewer (1)\obj\Debug\Picture Viewer (1).csproj.GenerateResource.cache
+E:\Praksa\Picture Viewer (1)\Picture Viewer (1)\obj\Debug\Picture Viewer (1).csproj.CoreCompileInputs.cache
+E:\Praksa\Picture Viewer (1)\Picture Viewer (1)\bin\Debug\Picture Viewer (1).exe.config
+E:\Praksa\Picture Viewer (1)\Picture Viewer (1)\bin\Debug\Picture Viewer (1).exe
+E:\Praksa\Picture Viewer (1)\Picture Viewer (1)\bin\Debug\Picture Viewer (1).pdb
+E:\Praksa\Picture Viewer (1)\Picture Viewer (1)\obj\Debug\Picture Viewer (1).exe
+E:\Praksa\Picture Viewer (1)\Picture Viewer (1)\obj\Debug\Picture Viewer (1).pdb

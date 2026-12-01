@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Praksa\\Picture Viewer (1)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21634EC0-6739-4055-93D7-5B1EDA349B7C}|Picture Viewer (1)\\Picture Viewer (1).csproj|E:\\Praksa\\Picture Viewer (1)\\picture viewer (1)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21634EC0-6739-4055-93D7-5B1EDA349B7C}|Picture Viewer (1)\\Picture Viewer (1).csproj|solutionrelative:picture viewer (1)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21634EC0-6739-4055-93D7-5B1EDA349B7C}|Picture Viewer (1)\\Picture Viewer (1).csproj|E:\\Praksa\\Picture Viewer (1)\\picture viewer (1)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21634EC0-6739-4055-93D7-5B1EDA349B7C}|Picture Viewer (1)\\Picture Viewer (1).csproj|solutionrelative:picture viewer (1)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\Praksa\\Picture Viewer (1)\\Picture Viewer (1)\\Form1.cs",
+              "RelativeDocumentMoniker": "Picture Viewer (1)\\Form1.cs",
+              "ToolTip": "E:\\Praksa\\Picture Viewer (1)\\Picture Viewer (1)\\Form1.cs",
+              "RelativeToolTip": "Picture Viewer (1)\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:41:22.385Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\Praksa\\Picture Viewer (1)\\Picture Viewer (1)\\Form1.cs",
+              "RelativeDocumentMoniker": "Picture Viewer (1)\\Form1.cs",
+              "ToolTip": "E:\\Praksa\\Picture Viewer (1)\\Picture Viewer (1)\\Form1.cs [Design]",
+              "RelativeToolTip": "Picture Viewer (1)\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:32:04.917Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
